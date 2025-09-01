@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Tutorial - Table Layout</title>
+</head>
+<body>
+    <h1>HTML Table Layout Wireframe</h1>
+    
+    <!-- Basic page layout using table -->
+    <table width="100%" border="1">
+        <!-- Header row -->
+        <tr>
+            <td colspan="3" height="80">
+                <strong>HEADER SECTION</strong>
+                <br>Logo | Navigation Menu | User Account
+            </td>
+        </tr>
+        
+        <!-- Content row -->
+        <tr>
+            <!-- Sidebar -->
+            <td width="20%" height="400">
+                <strong>SIDEBAR</strong>
+                <br>Categories
+                <br>Filters
+                <br>Advertisements
+            </td>
+            
+            <!-- Main content -->
+            <td width="60%" height="400">
+                <strong>MAIN CONTENT</strong>
+                <br>Products
+                <br>Banners
+                <br>Offers
+            </td>
+            
+            <!-- Right sidebar -->
+            <td width="20%" height="400">
+                <strong>RIGHT PANEL</strong>
+                <br>Cart
+                <br>Recommendations
+                <br>Ads
+            </td>
+        </tr>
+        
+        <!-- Footer row -->
+        <tr>
+            <td colspan="3" height="100">
+                <strong>FOOTER SECTION</strong>
+                <br>Links | Copyright | Contact Info
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Home Page Wireframe</title>
+</head>
+<body>
+    <!-- Main layout table -->
+    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+        
+        <!-- Header Section -->
+        <tr>
+            <td colspan="4" height="80" bgcolor="#f0f0f0">
+                <table width="100%">
+                    <tr>
+                        <!-- Logo -->
+                        <td width="15%">
+                            <img src="https://placehold.co/120x40/2874f0/ffffff?text=Flipkart" title="Flipkart - India's largest e-commerce platform" alt="Flipkart logo" width="120" height="40">
+                        </td>
+                        
+                        <!-- Search Box -->
+                        <td width="50%">
+                            <input type="text" placeholder="Search for products, brands and more" size="50">
+                            <button>Search</button>
+                        </td>
+                        
+                        <!-- User Actions -->
+                        <td width="35%" align="right">
+                            <a href="login.html">Login</a> | 
+                            <a href="cart.html">Cart (0)</a> | 
+                            <a href="account.html">My Account</a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+        <!-- Navigation Menu -->
+        <tr>
+            <td colspan="4" height="50" bgcolor="#e0e0e0">
+                <nav>
+                    <a href="#electronics">Electronics</a> | 
+                    <a href="#fashion">Fashion</a> | 
+                    <a href="#home">Home & Kitchen</a> | 
+                    <a href="#books">Books</a> | 
+                    <a href="#sports">Sports</a> | 
+                    <a href="#beauty">Beauty</a>
+                </nav>
+            </td>
+        </tr>
+        
+        <!-- Main Content Area -->
+        <tr>
+            <!-- Left Sidebar - Categories -->
+            <td width="20%" bgcolor="#f8f8f8" valign="top">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#mobiles">Mobiles</a></li>
+                    <li><a href="#laptops">Laptops</a></li>
+                    <li><a href="#fashion">Fashion</a></li>
+                    <li><a href="#home-appliances">Home Appliances</a></li>
+                    <li><a href="#books">Books</a></li>
+                </ul>
+                
+                <h3>Filters</h3>
+                <ul>
+                    <li>Price Range</li>
+                    <li>Brand</li>
+                    <li>Customer Rating</li>
+                    <li>Discount</li>
+                </ul>
+            </td>
+            
+            <!-- Main Content -->
+            <td width="55%" valign="top">
+                <!-- Banner Section -->
+                <h2>Today's Deals</h2>
+                <img src="https://placehold.co/500x200/ff6b6b/ffffff?text=Big+Sale+Banner" title="Special offers and discounts today" alt="Big sale promotional banner" width="500" height="200">
+                
+                <!-- Product Categories -->
+                <h3>Popular Categories</h3>
+                <table width="100%">
+                    <tr>
+                        <td width="25%" align="center">
+                            <img src="https://placehold.co/100x100/4ecdc4/ffffff?text=Mobiles" title="Latest smartphones and accessories" alt="Mobile phones category" width="100" height="100">
+                            <br><a href="#mobiles">Mobiles</a>
+                        </td>
+                        <td width="25%" align="center">
+                            <img src="https://placehold.co/100x100/45b7d1/ffffff?text=Laptops" title="Laptops, computers and accessories" alt="Laptops category" width="100" height="100">
+                            <br><a href="#laptops">Laptops</a>
+                        </td>
+                        <td width="25%" align="center">
+                            <img src="https://placehold.co/100x100/f9ca24/ffffff?text=Fashion" title="Clothing, shoes and fashion accessories" alt="Fashion category" width="100" height="100">
+                            <br><a href="#fashion">Fashion</a>
+                        </td>
+                        <td width="25%" align="center">
+                            <img src="https://placehold.co/100x100/6c5ce7/ffffff?text=Home" title="Home appliances and kitchen items" alt="Home and kitchen category" width="100" height="100">
+                            <br><a href="#home">Home & Kitchen</a>
+                        </td>
+                    </tr>
+                </table>
+                
+                <!-- Featured Products -->
+                <h3>Featured Products</h3>
+                <table width="100%">
+                    <tr>
+                        <td width="33%" align="center">
+                            <img src="https://placehold.co/150x150/eb4d4b/ffffff?text=Product+1" title="Best selling smartphone with great reviews" alt="Featured product 1" width="150" height="150">
+                            <br><strong>Smartphone</strong>
+                            <br>₹15,999 <s>₹19,999</s>
+                            <br><small>20% off</small>
+                        </td>
+                        <td width="33%" align="center">
+                            <img src="https://placehold.co/150x150/6ab04c/ffffff?text=Product+2" title="High performance laptop for professionals" alt="Featured product 2" width="150" height="150">
+                            <br><strong>Laptop</strong>
+                            <br>₹45,999 <s>₹55,999</s>
+                            <br><small>18% off</small>
+                        </td>
+                        <td width="33%" align="center">
+                            <img src="https://placehold.co/150x150/f0932b/ffffff?text=Product+3" title="Trendy fashion wear for all occasions" alt="Featured product 3" width="150" height="150">
+                            <br><strong>Fashion Wear</strong>
+                            <br>₹1,299 <s>₹1,999</s>
+                            <br><small>35% off</small>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            
+            <!-- Right Sidebar -->
+            <td width="25%" bgcolor="#f8f8f8" valign="top">
+                <h3>Your Account</h3>
+                <p><a href="login.html">Login</a> | <a href="signup.html">Sign Up</a></p>
+                
+                <h3>Cart Summary</h3>
+                <p>Items: 0<br>Total: ₹0</p>
+                
+                <h3>Recently Viewed</h3>
+                <img src="https://placehold.co/80x80/95a5a6/ffffff?text=Item" title="Recently viewed product" alt="Recently viewed item" width="80" height="80">
+                <br><small>Product Name</small>
+                
+                <h3>Recommendations</h3>
+                <img src="https://placehold.co/80x80/e17055/ffffff?text=Rec1" title="Recommended for you based on browsing" alt="Recommended product 1" width="80" height="80">
+                <br><small>Recommended Item</small>
+            </td>
+        </tr>
+        
+        <!-- Footer Section -->
+        <tr>
+            <td colspan="4" height="100" bgcolor="#2c3e50" style="color: white;">
+                <table width="100%">
+                    <tr>
+                        <td width="25%">
+                            <strong>About</strong><br>
+                            <small>
+                                <a href="#about" style="color: lightblue;">Contact Us</a><br>
+                                <a href="#careers" style="color: lightblue;">Careers</a><br>
+                                <a href="#press" style="color: lightblue;">Press</a>
+                            </small>
+                        </td>
+                        <td width="25%">
+                            <strong>Help</strong><br>
+                            <small>
+                                <a href="#support" style="color: lightblue;">Customer Support</a><br>
+                                <a href="#returns" style="color: lightblue;">Returns</a><br>
+                                <a href="#faq" style="color: lightblue;">FAQ</a>
+                            </small>
+                        </td>
+                        <td width="25%">
+                            <strong>Policy</strong><br>
+                            <small>
+                                <a href="#privacy" style="color: lightblue;">Privacy Policy</a><br>
+                                <a href="#terms" style="color: lightblue;">Terms of Use</a><br>
+                                <a href="#security" style="color: lightblue;">Security</a>
+                            </small>
+                        </td>
+                        <td width="25%">
+                            <strong>Social</strong><br>
+                            <small>
+                                <a href="https://facebook.com" target="_blank" style="color: lightblue;">Facebook</a><br>
+                                <a href="https://twitter.com" target="_blank" style="color: lightblue;">Twitter</a><br>
+                                <a href="https://youtube.com" target="_blank" style="color: lightblue;">YouTube</a>
+                            </small>
+                        </td>
+                    </tr>
+                </table>
+                <center>
+                    <small>© 2025 Flipkart Clone. All rights reserved. | Made for Educational Purpose</small>
+                </center>
+            </td>
+        </tr>
+        
+    </table>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Home - HTML5 Semantic Version</title>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <table width="100%" border="1" cellpadding="10">
+            <tr>
+                <!-- Logo -->
+                <td width="15%">
+                    <img src="https://placehold.co/150x50/2874f0/ffffff?text=Flipkart" title="Flipkart - India's leading e-commerce platform" alt="Flipkart main logo" width="150" height="50">
+                </td>
+                
+                <!-- Search Section -->
+                <td width="50%">
+                    <form>
+                        <input type="text" placeholder="Search for products, brands and more" size="40">
+                        <button type="submit">🔍 Search</button>
+                    </form>
+                </td>
+                
+                <!-- User Account Section -->
+                <td width="35%" align="right">
+                    <a href="#login">Login</a> | 
+                    <a href="#cart">🛒 Cart (0)</a> | 
+                    <a href="#account">My Account</a>
+                </td>
+            </tr>
+        </table>
+    </header>
+    
+    <!-- Navigation Menu -->
+    <nav>
+        <table width="100%" border="1" cellpadding="5" bgcolor="#f1f3f6">
+            <tr>
+                <td align="center"><a href="#electronics">📱 Electronics</a></td>
+                <td align="center"><a href="#fashion">👕 Fashion</a></td>
+                <td align="center"><a href="#home">🏠 Home & Kitchen</a></td>
+                <td align="center"><a href="#books">📚 Books</a></td>
+                <td align="center"><a href="#sports">⚽ Sports</a></td>
+                <td align="center"><a href="#beauty">💄 Beauty</a></td>
+            </tr>
+        </table>
+    </nav>
+    
+    <!-- Main Content Area -->
+    <main>
+        <table width="100%" border="1" cellpadding="15">
+            <tr>
+                <!-- Left Sidebar -->
+                <td width="20%" valign="top" bgcolor="#fafafa">
+                    <section>
+                        <h3>Categories</h3>
+                        <ul>
+                            <li><a href="#mobiles">📱 Mobiles</a></li>
+                            <li><a href="#computers">💻 Computers</a></li>
+                            <li><a href="#tvs">📺 TVs & Appliances</a></li>
+                            <li><a href="#mens-fashion">👔 Men's Fashion</a></li>
+                            <li><a href="#womens-fashion">👗 Women's Fashion</a></li>
+                            <li><a href="#baby-kids">👶 Baby & Kids</a></li>
+                        </ul>
+                        
+                        <h3>Filters</h3>
+                        <form>
+                            <p><strong>Price Range:</strong></p>
+                            <input type="checkbox"> Under ₹500<br>
+                            <input type="checkbox"> ₹500 - ₹1000<br>
+                            <input type="checkbox"> ₹1000 - ₹5000<br>
+                            <input type="checkbox"> Above ₹5000<br>
+                            
+                            <p><strong>Brand:</strong></p>
+                            <input type="checkbox"> Samsung<br>
+                            <input type="checkbox"> Apple<br>
+                            <input type="checkbox"> Mi<br>
+                            <input type="checkbox"> OnePlus<br>
+                        </form>
+                    </section>
+                </td>
+                
+                <!-- Main Content -->
+                <td width="55%" valign="top">
+                    <!-- Banner Section -->
+                    <section>
+                        <h2>Special Offers</h2>
+                        <img src="https://placehold.co/550x250/ff6b6b/ffffff?text=MEGA+SALE+50%25+OFF" title="Limited time offer - Up to 50% discount on electronics" alt="Mega sale banner 50% off" width="550" height="250">
+                    </section>
+                    
+                    <!-- Product Showcase -->
+                    <section>
+                        <h3>Trending Products</h3>
+                        <table width="100%">
+                            <tr>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/3742fa/ffffff?text=iPhone" title="iPhone 15 Pro - Latest model with advanced features" alt="Latest iPhone model" width="150" height="150">
+                                    <br><strong>iPhone 15 Pro</strong>
+                                    <br>₹1,29,999 <s>₹1,49,999</s>
+                                    <br><small>⭐⭐⭐⭐⭐ (4.5)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/2ed573/ffffff?text=Samsung" title="Samsung Galaxy S24 - Premium Android phone" alt="Samsung Galaxy smartphone" width="150" height="150">
+                                    <br><strong>Samsung Galaxy S24</strong>
+                                    <br>₹79,999 <s>₹89,999</s>
+                                    <br><small>⭐⭐⭐⭐ (4.2)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/ff4757/ffffff?text=Mi+Phone" title="Mi 14 Pro - Best value for money smartphone" alt="Mi smartphone" width="150" height="150">
+                                    <br><strong>Mi 14 Pro</strong>
+                                    <br>₹29,999 <s>₹34,999</s>
+                                    <br><small>⭐⭐⭐⭐ (4.3)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </section>
+                    
+                    <!-- More Products -->
+                    <section>
+                        <h3>Electronics Deals</h3>
+                        <table width="100%">
+                            <tr>
+                                <td width="50%" align="center">
+                                    <img src="https://placehold.co/200x150/574b90/ffffff?text=Laptop+Deal" title="Gaming laptop with high performance specifications" alt="Laptop special offer" width="200" height="150">
+                                    <br><strong>Gaming Laptop</strong>
+                                    <br>₹65,999 <s>₹79,999</s>
+                                </td>
+                                <td width="50%" align="center">
+                                    <img src="https://placehold.co/200x150/ff9ff3/ffffff?text=TV+Offer" title="4K Smart TV with latest streaming features" alt="Smart TV special offer" width="200" height="150">
+                                    <br><strong>Smart TV 55"</strong>
+                                    <br>₹35,999 <s>₹49,999</s>
+                                </td>
+                            </tr>
+                        </table>
+                    </section>
+                </td>
+                
+                <!-- Right Sidebar -->
+                <td width="25%" valign="top" bgcolor="#fafafa">
+                    <section>
+                        <h3>Your Activity</h3>
+                        
+                        <h4>Recently Viewed</h4>
+                        <img src="https://placehold.co/100x80/dda0dd/ffffff?text=Recent" title="Product you viewed yesterday" alt="Recently viewed product" width="100" height="80">
+                        <br><small>Product viewed yesterday</small>
+                        
+                        <h4>Wishlist</h4>
+                        <img src="https://placehold.co/100x80/20b2aa/ffffff?text=Wishlist" title="Item saved in your wishlist" alt="Wishlist item" width="100" height="80">
+                        <br><small>Saved item</small>
+                        
+                        <h4>Recommendations</h4>
+                        <img src="https://placehold.co/100x80/cd853f/ffffff?text=Suggest" title="Recommended based on your preferences" alt="Product recommendation" width="100" height="80">
+                        <br><small>Suggested for you</small>
+                        
+                        <h4>Advertisements</h4>
+                        <img src="https://placehold.co/120x100/ff1493/ffffff?text=AD" title="Special promotional offer" alt="Advertisement banner" width="120" height="100">
+                    </section>
+                </td>
+            </tr>
+        </table>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+        <table width="100%" border="1" cellpadding="15" bgcolor="#172337" style="color: white;">
+            <tr>
+                <td width="25%">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#contact" style="color: lightblue;">Contact Us</a></li>
+                        <li><a href="#about" style="color: lightblue;">About Flipkart</a></li>
+                        <li><a href="#careers" style="color: lightblue;">Careers</a></li>
+                        <li><a href="#stories" style="color: lightblue;">Flipkart Stories</a></li>
+                    </ul>
+                </td>
+                <td width="25%">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#payments" style="color: lightblue;">Payments</a></li>
+                        <li><a href="#shipping" style="color: lightblue;">Shipping</a></li>
+                        <li><a href="#returns" style="color: lightblue;">Returns</a></li>
+                        <li><a href="#faq" style="color: lightblue;">FAQ</a></li>
+                    </ul>
+                </td>
+                <td width="25%">
+                    <h4>Policy</h4>
+                    <ul>
+                        <li><a href="#return-policy" style="color: lightblue;">Return Policy</a></li>
+                        <li><a href="#privacy" style="color: lightblue;">Privacy Policy</a></li>
+                        <li><a href="#terms" style="color: lightblue;">Terms of Use</a></li>
+                        <li><a href="#security" style="color: lightblue;">Security</a></li>
+                    </ul>
+                </td>
+                <td width="25%">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="https://facebook.com" target="_blank" style="color: lightblue;">Facebook</a></li>
+                        <li><a href="https://twitter.com" target="_blank" style="color: lightblue;">Twitter</a></li>
+                        <li><a href="https://youtube.com" target="_blank" style="color: lightblue;">YouTube</a></li>
+                        <li><a href="https://instagram.com" target="_blank" style="color: lightblue;">Instagram</a></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </footer>
+    
+</body>
+</html>
+
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Sign-In Page Wireframe</title>
+</head>
+<body>
+    <!-- Header - Simplified for login page -->
+    <header>
+        <table width="100%" border="1" cellpadding="10" bgcolor="#2874f0">
+            <tr>
+                <td width="30%">
+                    <img src="https://placehold.co/150x50/ffffff/2874f0?text=Flipkart" title="Flipkart - Secure login to your account" alt="Flipkart logo white version" width="150" height="50">
+                </td>
+                <td width="70%" align="right" style="color: white;">
+                    <a href="index.html" style="color: white;">🏠 Home</a> | 
+                    <a href="help.html" style="color: white;">❓ Help</a> | 
+                    <a href="signup.html" style="color: white;">📝 Sign Up</a>
+                </td>
+            </tr>
+        </table>
+    </header>
+    
+    <!-- Main Login Content -->
+    <main>
+        <table width="100%" height="500" border="1">
+            <tr>
+                <!-- Left Side - Welcome Image/Info -->
+                <td width="60%" valign="center" align="center" bgcolor="#f8f9fa">
+                    <img src="https://placehold.co/400x300/4ecdc4/ffffff?text=Welcome+Back" title="Welcome back to Flipkart family" alt="Welcome back illustration" width="400" height="300">
+                    
+                    <h2>Welcome Back!</h2>
+                    <p>Access your account to continue shopping<br>
+                    Millions of products waiting for you</p>
+                    
+                    <h3>Why Flipkart?</h3>
+                    <ul style="text-align: left; display: inline-block;">
+                        <li>✅ Secure payments</li>
+                        <li>✅ Fast delivery</li>
+                        <li>✅ Easy returns</li>
+                        <li>✅ 24/7 customer support</li>
+                    </ul>
+                </td>
+                
+                <!-- Right Side - Login Form -->
+                <td width="40%" valign="center" align="center" bgcolor="#ffffff">
+                    <section>
+                        <h2>Login to Your Account</h2>
+                        
+                        <form>
+                            <table cellpadding="10">
+                                <tr>
+                                    <td colspan="2">
+                                        <img src="https://placehold.co/80x80/2874f0/ffffff?text=👤" title="Secure user login" alt="User login icon" width="80" height="80">
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="email">Email/Mobile:</label></td>
+                                    <td><input id="email" name="email" type="email" required size="25" placeholder="Enter email or mobile number"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="password">Password:</label></td>
+                                    <td><input id="password" name="password" type="password" required size="25" placeholder="Enter your password"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <input id="remember" type="checkbox"> 
+                                        <label for="remember">Remember me</label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <button type="submit">🔐 Login</button>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <small>
+                                            <a href="#forgot-password">Forgot Password?</a>
+                                        </small>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                        
+                        <hr>
+                        
+                        <h3>Alternative Login Options</h3>
+                        <p>
+                            <button>📱 Login with OTP</button><br><br>
+                            <button>🌐 Google Login</button><br><br>
+                            <button>📘 Facebook Login</button>
+                        </p>
+                        
+                        <hr>
+                        
+                        <p>नया user हैं? <a href="signup.html"><strong>Sign Up करें</strong></a></p>
+                    </section>
+                </td>
+            </tr>
+        </table>
+    </main>
+    
+    <!-- Footer - Simplified for login page -->
+    <footer>
+        <table width="100%" border="1" cellpadding="10" bgcolor="#f1f3f6">
+            <tr>
+                <td align="center">
+                    <small>
+                        <a href="#privacy">Privacy Policy</a> | 
+                        <a href="#terms">Terms of Use</a> | 
+                        <a href="#security">Security</a> | 
+                        <a href="#help">Help Center</a>
+                        <br><br>
+                        © 2025 Flipkart Clone. Secure login powered by industry standards.
+                    </small>
+                </td>
+            </tr>
+        </table>
+    </footer>
+    
+</body>
+</html>
+
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Sign-Up Page Wireframe</title>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <table width="100%" border="1" cellpadding="10" bgcolor="#2874f0">
+            <tr>
+                <td width="30%">
+                    <img src="https://placehold.co/150x50/ffffff/2874f0?text=Flipkart" title="Join Flipkart - India's trusted shopping destination" alt="Flipkart logo for registration" width="150" height="50">
+                </td>
+                <td width="70%" align="right" style="color: white;">
+                    <a href="index.html" style="color: white;">🏠 Home</a> | 
+                    <a href="login.html" style="color: white;">🔐 Already have account? Login</a> | 
+                    <a href="help.html" style="color: white;">❓ Help</a>
+                </td>
+            </tr>
+        </table>
+    </header>
+    
+    <!-- Main Registration Content -->
+    <main>
+        <table width="100%" height="600" border="1">
+            <tr>
+                <!-- Left Side - Benefits and Trust Building -->
+                <td width="50%" valign="top" bgcolor="#f8f9fa" style="padding: 20px;">
+                    <section>
+                        <h2>Join Flipkart Family</h2>
+                        <img src="https://placehold.co/350x200/4ecdc4/ffffff?text=Join+Millions" title="Become part of India's largest shopping community" alt="Join millions of happy customers" width="350" height="200">
+                        
+                        <h3>क्यों Flipkart choose करें?</h3>
+                        
+                        <table width="100%">
+                            <tr>
+                                <td width="15%">
+                                    <img src="https://placehold.co/40x40/ff6b6b/ffffff?text=🛡️" title="100% secure transactions" alt="Security icon" width="40" height="40">
+                                </td>
+                                <td width="85%">
+                                    <strong>100% Secure</strong><br>
+                                    <small>Your data और payments completely safe</small>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <img src="https://placehold.co/40x40/4ecdc4/ffffff?text=🚚" title="Quick delivery service" alt="Fast delivery icon" width="40" height="40">
+                                </td>
+                                <td>
+                                    <strong>Fast Delivery</strong><br>
+                                    <small>Next day delivery available</small>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <img src="https://placehold.co/40x40/45b7d1/ffffff?text=💰" title="Competitive pricing" alt="Best prices icon" width="40" height="40">
+                                </td>
+                                <td>
+                                    <strong>Best Prices</strong><br>
+                                    <small>Guaranteed lowest prices</small>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td>
+                                    <img src="https://placehold.co/40x40/f9ca24/ffffff?text=📞" title="24/7 customer service" alt="Customer support icon" width="40" height="40">
+                                </td>
+                                <td>
+                                    <strong>24/7 Support</strong><br>
+                                    <small>Always available for help</small>
+                                </td>
+                            </tr>
+                        </table>
+                        
+                        <h3>Social Proof</h3>
+                        <p>
+                            <strong>50+ Crore</strong> Happy Customers<br>
+                            <strong>1+ Crore</strong> Products Available<br>
+                            <strong>10+ Years</strong> Trusted Service
+                        </p>
+                        
+                        <img src="https://placehold.co/300x100/6c5ce7/ffffff?text=Customer+Reviews" title="Read what our customers say about us" alt="Customer testimonials" width="300" height="100">
+                    </section>
+                </td>
+                
+                <!-- Right Side - Registration Form -->
+                <td width="50%" valign="top" align="center" bgcolor="#ffffff" style="padding: 20px;">
+                    <section>
+                        <h2>Create New Account</h2>
+                        <img src="https://placehold.co/100x100/2874f0/ffffff?text=👤+" title="Create your new Flipkart account" alt="New user registration icon" width="100" height="100">
+                        
+                        <form>
+                            <table cellpadding="8">
+                                <tr>
+                                    <td colspan="2"><h3>Personal Information</h3></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="fullname">Full Name: *</label></td>
+                                    <td><input id="fullname" name="fullname" type="text" required size="25" placeholder="Enter your full name"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="email">Email: *</label></td>
+                                    <td><input id="email" name="email" type="email" required size="25" placeholder="Enter email address"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="mobile">Mobile Number: *</label></td>
+                                    <td><input id="mobile" name="mobile" type="tel" required size="25" placeholder="+91-XXXXXXXXXX"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2"><h3>Account Security</h3></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="password">Password: *</label></td>
+                                    <td><input id="password" name="password" type="password" required size="25" placeholder="Create strong password"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="confirm-password">Confirm Password: *</label></td>
+                                    <td><input id="confirm-password" name="confirm-password" type="password" required size="25" placeholder="Re-enter password"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2"><h3>Additional Details</h3></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="gender">Gender:</label></td>
+                                    <td>
+                                        <input id="male" name="gender" type="radio" value="male">
+                                        <label for="male">Male</label>
+                                        
+                                        <input id="female" name="gender" type="radio" value="female">
+                                        <label for="female">Female</label>
+                                        
+                                        <input id="other" name="gender" type="radio" value="other">
+                                        <label for="other">Other</label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="birthdate">Date of Birth:</label></td>
+                                    <td><input id="birthdate" name="birthdate" type="date"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <h3>Preferences</h3>
+                                        <input id="newsletter" type="checkbox"> 
+                                        <label for="newsletter">Email updates के लिए subscribe करें</label><br>
+                                        
+                                        <input id="sms" type="checkbox"> 
+                                        <label for="sms">SMS notifications receive करें</label><br>
+                                        
+                                        <input id="whatsapp" type="checkbox"> 
+                                        <label for="whatsapp">WhatsApp updates receive करें</label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <input id="terms" type="checkbox" required> 
+                                        <label for="terms">
+                                            मैं <a href="#terms" target="_blank">Terms & Conditions</a> 
+                                            और <a href="#privacy" target="_blank">Privacy Policy</a> से agree करता हूँ *
+                                        </label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <button type="submit" style="font-size: 16px; padding: 10px 30px;">
+                                            🎉 Create Account
+                                        </button>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <hr>
+                                        <h4>या Social Media से join करें</h4>
+                                        <button type="button">📘 Facebook से Sign Up</button><br><br>
+                                        <button type="button">🌐 Google से Sign Up</button>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <small>
+                                            Already have account? 
+                                            <a href="login.html"><strong>Login करें</strong></a>
+                                        </small>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </section>
+                </td>
+            </tr>
+        </table>
+    </main>
+    
+    <!-- Footer - Minimal for registration page -->
+    <footer>
+        <table width="100%" border="1" cellpadding="10" bgcolor="#172337" style="color: white;">
+            <tr>
+                <td width="33%" align="center">
+                    <small>
+                        <strong>Secure Registration</strong><br>
+                        🔒 SSL Encrypted<br>
+                        🛡️ Data Protected
+                    </small>
+                </td>
+                <td width="33%" align="center">
+                    <small>
+                        <strong>Need Help?</strong><br>
+                        📞 Call: 1800-XXX-XXXX<br>
+                        ✉️ Email: support@flipkart.com
+                    </small>
+                </td>
+                <td width="33%" align="center">
+                    <small>
+                        <strong>Follow Us</strong><br>
+                        <a href="https://facebook.com" target="_blank" style="color: lightblue;">Facebook</a> | 
+                        <a href="https://twitter.com" target="_blank" style="color: lightblue;">Twitter</a>
+                    </small>
+                </td>
+            </tr>
+        </table>
+    </footer>
+    
+</body>
+</html>
+
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete E-commerce Wireframe System</title>
+</head>
+<body>
+    <!-- Global Header -->
+    <header>
+        <table width="100%" border="1" cellpadding="10" bgcolor="#2874f0">
+            <tr>
+                <td width="20%">
+                    <a href="#home">
+                        <img src="https://placehold.co/150x50/ffffff/2874f0?text=Flipkart" title="Flipkart - Your shopping destination" alt="Flipkart main logo" width="150" height="50">
+                    </a>
+                </td>
+                <td width="50%">
+                    <form>
+                        <input type="text" placeholder="Search for products, brands and more" size="40">
+                        <button type="submit">🔍</button>
+                    </form>
+                </td>
+                <td width="30%" align="right" style="color: white;">
+                    <a href="#login" style="color: white;">🔐 Login</a> | 
+                    <a href="#signup" style="color: white;">📝 Sign Up</a> | 
+                    <a href="#cart" style="color: white;">🛒 Cart</a>
+                </td>
+            </tr>
+        </table>
+    </header>
+    
+    <!-- Navigation Tabs -->
+    <nav>
+        <table width="100%" border="1" bgcolor="#f1f3f6">
+            <tr>
+                <td align="center" style="padding: 10px;">
+                    <a href="#home"><strong>🏠 HOME PAGE</strong></a>
+                </td>
+                <td align="center" style="padding: 10px;">
+                    <a href="#login"><strong>🔐 SIGN-IN PAGE</strong></a>
+                </td>
+                <td align="center" style="padding: 10px;">
+                    <a href="#signup"><strong>📝 SIGN-UP PAGE</strong></a>
+                </td>
+            </tr>
+        </table>
+    </nav>
+    
+    <!-- HOME PAGE SECTION -->
+    <main>
+        <section id="home">
+            <h2>🏠 HOME PAGE WIREFRAME</h2>
+            
+            <table width="100%" border="1" cellpadding="15">
+                <tr>
+                    <!-- Categories Sidebar -->
+                    <td width="20%" valign="top" bgcolor="#fafafa">
+                        <h3>Shop by Category</h3>
+                        <ul>
+                            <li><a href="#electronics">📱 Electronics</a></li>
+                            <li><a href="#fashion">👕 Fashion</a></li>
+                            <li><a href="#home-garden">🏡 Home & Garden</a></li>
+                            <li><a href="#sports">⚽ Sports</a></li>
+                            <li><a href="#books">📚 Books</a></li>
+                        </ul>
+                        
+                        <h4>Today's Deals</h4>
+                        <img src="https://placehold.co/150x100/ff4757/ffffff?text=DEAL" title="Limited time offer - up to 70% off" alt="Today's special deal" width="150" height="100">
+                        <br><small>Up to 70% OFF</small>
+                    </td>
+                    
+                    <!-- Main Content Area -->
+                    <td width="60%" valign="top">
+                        <!-- Hero Banner -->
+                        <img src="https://placehold.co/600x250/ff6b6b/ffffff?text=MEGA+SALE+LIVE" title="Mega sale live now - don't miss out!" alt="Mega sale hero banner" width="600" height="250">
+                        
+                        <!-- Featured Categories -->
+                        <h3>Featured Categories</h3>
+                        <table width="100%">
+                            <tr>
+                                <td width="25%" align="center">
+                                    <img src="https://placehold.co/120x120/4ecdc4/ffffff?text=Mobiles" title="Latest smartphones with best offers" alt="Mobile phones category" width="120" height="120">
+                                    <br><a href="#mobiles"><strong>Mobiles</strong></a>
+                                    <br><small>Up to 40% off</small>
+                                </td>
+                                <td width="25%" align="center">
+                                    <img src="https://placehold.co/120x120/45b7d1/ffffff?text=Laptops" title="High performance laptops for work and gaming" alt="Laptops category" width="120" height="120">
+                                    <br><a href="#laptops"><strong>Laptops</strong></a>
+                                    <br><small>Starting ₹25,999</small>
+                                </td>
+                                <td width="25%" align="center">
+                                    <img src="https://placehold.co/120x120/f9ca24/ffffff?text=Fashion" title="Trending fashion for men and women" alt="Fashion category" width="120" height="120">
+                                    <br><a href="#fashion"><strong>Fashion</strong></a>
+                                    <br><small>Min 50% off</small>
+                                </td>
+                                <td width="25%" align="center">
+                                    <img src="https://placehold.co/120x120/6c5ce7/ffffff?text=Appliances" title="Home appliances with warranty and service" alt="Home appliances category" width="120" height="120">
+                                    <br><a href="#appliances"><strong>Appliances</strong></a>
+                                    <br><small>Exchange offers</small>
+                                </td>
+                            </tr>
+                        </table>
+                        
+                        <!-- Best Sellers -->
+                        <h3>Best Sellers</h3>
+                        <table width="100%">
+                            <tr>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/eb4d4b/ffffff?text=iPhone" title="iPhone 15 Pro - Most popular smartphone" alt="iPhone best seller" width="150" height="150">
+                                    <br><strong>iPhone 15 Pro</strong>
+                                    <br>₹1,29,999 <s>₹1,49,999</s>
+                                    <br><small>⭐⭐⭐⭐⭐ (4.5)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/00d2d3/ffffff?text=Laptop" title="Gaming laptop with latest specifications" alt="Laptop best seller" width="150" height="150">
+                                    <br><strong>Gaming Laptop</strong>
+                                    <br>₹65,999 <s>₹79,999</s>
+                                    <br><small>⭐⭐⭐⭐ (4.2)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                                <td width="33%" align="center">
+                                    <img src="https://placehold.co/150x150/ff9ff3/ffffff?text=T-Shirt" title="Premium quality cotton t-shirt" alt="T-shirt best seller" width="150" height="150">
+                                    <br><strong>Cotton T-Shirt</strong>
+                                    <br>₹499 <s>₹999</s>
+                                    <br><small>⭐⭐⭐⭐ (4.0)</small>
+                                    <br><button>Add to Cart</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    
+                    <!-- Right Sidebar -->
+                    <td width="20%" valign="top" bgcolor="#fafafa">
+                        <h3>Account Panel</h3>
+                        <p>
+                            <a href="#login">🔐 Login</a><br>
+                            <a href="#signup">📝 New User? Register</a>
+                        </p>
+                        
+                        <h4>Quick Actions</h4>
+                        <ul>
+                            <li><a href="#orders">My Orders</a></li>
+                            <li><a href="#wishlist">Wishlist</a></li>
+                            <li><a href="#rewards">Rewards</a></li>
+                            <li><a href="#coupons">Coupons</a></li>
+                        </ul>
+                        
+                        <h4>Customer Care</h4>
+                        <img src="https://placehold.co/100x80/27ae60/ffffff?text=Help" title="24/7 customer support available" alt="Customer care support" width="100" height="80">
+                        <br><small>24/7 Support Available</small>
+                        
+                        <h4>Download App</h4>
+                        <img src="https://placehold.co/120x40/000000/ffffff?text=Play+Store" title="Download Flipkart app from Google Play Store" alt="Download from Play Store" width="120" height="40">
+                        <br>
+                        <img src="https://placehold.co/120x40/000000/ffffff?text=App+Store" title="Download Flipkart app from Apple App Store" alt="Download from App Store" width="120" height="40">
+                    </td>
+                </tr>
+            </table>
+        </section>
+        
+        <hr style="margin: 30px 0;">
+        
+        <!-- SIGN-IN PAGE SECTION -->
+        <section id="login">
+            <h2>🔐 SIGN-IN PAGE WIREFRAME</h2>
+            
+            <table width="100%" border="1" height="400">
+                <tr>
+                    <!-- Login Benefits -->
+                    <td width="60%" valign="center" bgcolor="#f8f9fa" style="padding: 30px;">
+                        <img src="https://placehold.co/350x200/4ecdc4/ffffff?text=Welcome+Back" title="Welcome back to your Flipkart account" alt="Welcome back user illustration" width="350" height="200">
+                        
+                        <h3>Welcome Back to Flipkart!</h3>
+                        <p>Continue your shopping journey</p>
+                        
+                        <h4>Your Benefits:</h4>
+                        <ul>
+                            <li>🛒 Saved Cart Items</li>
+                            <li>❤️ Your Wishlist</li>
+                            <li>🎁 Personalized Recommendations</li>
+                            <li>🚚 Order Tracking</li>
+                            <li>💰 Flipkart Plus Benefits</li>
+                        </ul>
+                    </td>
+                    
+                    <!-- Login Form -->
+                    <td width="40%" valign="center" align="center" bgcolor="#ffffff" style="padding: 20px;">
+                        <h3>Login to Your Account</h3>
+                        <img src="https://placehold.co/80x80/2874f0/ffffff?text=🔐" title="Secure login to your account" alt="Secure login icon" width="80" height="80">
+                        
+                        <form>
+                            <table cellpadding="8">
+                                <tr>
+                                    <td><label for="login-email">Email/Mobile:</label></td>
+                                </tr>
+                                <tr>
+                                    <td><input id="login-email" name="login-email" type="text" required size="25" placeholder="Enter email or mobile"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="login-password">Password:</label></td>
+                                </tr>
+                                <tr>
+                                    <td><input id="login-password" name="login-password" type="password" required size="25" placeholder="Enter password"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td>
+                                        <input id="remember-me" type="checkbox"> 
+                                        <label for="remember-me">Remember me</label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td align="center">
+                                        <button type="submit">🔓 Login</button>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td align="center">
+                                        <small><a href="#forgot">Forgot Password?</a></small>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                        
+                        <hr>
+                        <h4>Quick Login Options</h4>
+                        <button>📱 Login with OTP</button><br><br>
+                        <button>🌐 Google Login</button><br><br>
+                        <button>📘 Facebook Login</button>
+                        
+                        <hr>
+                        <p><small>New to Flipkart? <a href="#signup"><strong>Create Account</strong></a></small></p>
+                    </td>
+                </tr>
+            </table>
+        </section>
+        
+        <hr style="margin: 30px 0;">
+        
+        <!-- SIGN-UP PAGE SECTION -->
+        <section id="signup">
+            <h2>📝 SIGN-UP PAGE WIREFRAME</h2>
+            
+            <table width="100%" border="1">
+                <tr>
+                    <!-- Sign-up Benefits -->
+                    <td width="40%" valign="top" bgcolor="#f8f9fa" style="padding: 20px;">
+                        <h3>Join Flipkart Today!</h3>
+                        <img src="https://placehold.co/300x180/6c5ce7/ffffff?text=Join+50Cr+Users" title="Become part of India's largest shopping community" alt="Join 50 crore users" width="300" height="180">
+                        
+                        <h4>Exclusive Benefits:</h4>
+                        <table width="100%">
+                            <tr>
+                                <td width="15%">🎁</td>
+                                <td width="85%"><strong>Welcome Offer:</strong> ₹500 off on first order</td>
+                            </tr>
+                            <tr>
+                                <td>⚡</td>
+                                <td><strong>Plus Membership:</strong> Free और fast delivery</td>
+                            </tr>
+                            <tr>
+                                <td>🛡️</td>
+                                <td><strong>Secure Shopping:</strong> 100% payment protection</td>
+                            </tr>
+                            <tr>
+                                <td>🎯</td>
+                                <td><strong>Personalized:</strong> Recommendations just for you</td>
+                            </tr>
+                        </table>
+                        
+                        <h4>Trusted by Millions</h4>
+                        <p>
+                            <strong>50+ Crore</strong> Happy Customers<br>
+                            <strong>1+ Lakh</strong> Sellers<br>
+                            <strong>3+ Crore</strong> Products
+                        </p>
+                        
+                        <img src="https://placehold.co/250x80/27ae60/ffffff?text=Trusted+Platform" title="Certified and trusted by millions" alt="Trusted platform badges" width="250" height="80">
+                    </td>
+                    
+                    <!-- Registration Form -->
+                    <td width="60%" valign="top" style="padding: 20px;">
+                        <h3>Create Your Flipkart Account</h3>
+                        
+                        <form>
+                            <table width="100%" cellpadding="5">
+                                <!-- Personal Information -->
+                                <tr>
+                                    <td colspan="2" bgcolor="#e8f4f8">
+                                        <strong>📋 Personal Information</strong>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td width="30%"><label for="reg-name">Full Name: *</label></td>
+                                    <td width="70%"><input id="reg-name" name="reg-name" type="text" required size="30" placeholder="Enter your full name"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="reg-email">Email Address: *</label></td>
+                                    <td><input id="reg-email" name="reg-email" type="email" required size="30" placeholder="your.email@example.com"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="reg-mobile">Mobile Number: *</label></td>
+                                    <td><input id="reg-mobile" name="reg-mobile" type="tel" required size="30" placeholder="+91-XXXXXXXXXX"></td>
+                                </tr>
+                                
+                                <!-- Account Security -->
+                                <tr>
+                                    <td colspan="2" bgcolor="#e8f4f8">
+                                        <strong>🔐 Account Security</strong>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="reg-password">Create Password: *</label></td>
+                                    <td><input id="reg-password" name="reg-password" type="password" required size="30" placeholder="Minimum 8 characters"></td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="reg-confirm">Confirm Password: *</label></td>
+                                    <td><input id="reg-confirm" name="reg-confirm" type="password" required size="30" placeholder="Re-enter password"></td>
+                                </tr>
+                                
+                                <!-- Optional Information -->
+                                <tr>
+                                    <td colspan="2" bgcolor="#e8f4f8">
+                                        <strong>👤 Additional Details (Optional)</strong>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label>Gender:</label></td>
+                                    <td>
+                                        <input id="reg-male" name="reg-gender" type="radio" value="male">
+                                        <label for="reg-male">Male</label>
+                                        
+                                        <input id="reg-female" name="reg-gender" type="radio" value="female">
+                                        <label for="reg-female">Female</label>
+                                        
+                                        <input id="reg-other" name="reg-gender" type="radio" value="other">
+                                        <label for="reg-other">Other</label>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td><label for="reg-dob">Date of Birth:</label></td>
+                                    <td><input id="reg-dob" name="reg-dob" type="date"></td>
+                                </tr>
+                                
+                                <!-- Preferences -->
+                                <tr>
+                                    <td colspan="2" bgcolor="#e8f4f8">
+                                        <strong>📬 Communication Preferences</strong>
+                                    </td>
+                                </tr>
+                                
+                                <tr>
+                                    <td colspan="2">
+                                        <input id="email-updates" type="checkbox" checked> 
+                                        <label for="email-updates">📧 Email updates about offers और new products</label><br>
+                                        
+                                        <input id="sms-updates" type="checkbox"> 
+                                        <label for="sms-updates">📱 SMS notifications for orders और offers</label><br>
+                                        
+                                        <input id="whatsapp-updates" type="checkbox"> 
+                                        <label for="whatsapp-updates">💬 WhatsApp updates</label>
+                                    </td>
+                                </tr>
+                                
+                                <!-- Terms Agreement -->
+                                <tr>
+                                    <td colspan="2">
+                                        <input id="reg-terms" type="checkbox" required> 
+                                        <label for="reg-terms">
+                                            मैं <a href="#terms" target="_blank">Terms & Conditions</a> 
+                                            और <a href="#privacy" target="_blank">Privacy Policy</a> से agree करता/करती हूँ *
+                                        </label>
+                                    </td>
+                                </tr>
+                                
+                                <!-- Submit Button -->
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <button type="submit" style="font-size: 16px; padding: 12px 40px;">
+                                            🎉 Create My Account
+                                        </button>
+                                    </td>
+                                </tr>
+                                
+                                <!-- Alternative Options -->
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <hr>
+                                        <h4>या Quick Sign-Up करें</h4>
+                                        <button type="button">📘 Continue with Facebook</button><br><br>
+                                        <button type="button">🌐 Continue with Google</button><br><br>
+                                        <button type="button">📱 Sign up with Phone OTP</button>
+                                    </td>
+                                </tr>
+                                
+                                <!-- Login Link -->
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <p><small>
+                                            Already have account? 
+                                            <a href="#login"><strong>Login करें</strong></a>
+                                        </small></p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+        </section>
+    </main>
+    
+    <!-- Global Footer -->
+    <footer>
+        <table width="100%" border="1" cellpadding="15" bgcolor="#172337" style="color: white;">
+            <tr>
+                <td width="20%">
+                    <h4>About</h4>
+                    <ul style="color: lightgray;">
+                        <li><a href="#contact" style="color: lightblue;">Contact Us</a></li>
+                        <li><a href="#about" style="color: lightblue;">About Flipkart</a></li>
+                        <li><a href="#careers" style="color: lightblue;">Careers</a></li>
+                        <li><a href="#press" style="color: lightblue;">Press</a></li>
+                    </ul>
+                </td>
+                <td width="20%">
+                    <h4>Help</h4>
+                    <ul style="color: lightgray;">
+                        <li><a href="#payments" style="color: lightblue;">Payments</a></li>
+                        <li><a href="#shipping" style="color: lightblue;">Shipping</a></li>
+                        <li><a href="#returns" style="color: lightblue;">Returns</a></li>
+                        <li><a href="#faq" style="color: lightblue;">FAQ</a></li>
+                    </ul>
+                </td>
+                <td width="20%">
+                    <h4>Policy</h4>
+                    <ul style="color: lightgray;">
+                        <li><a href="#return-policy" style="color: lightblue;">Return Policy</a></li>
+                        <li><a href="#privacy" style="color: lightblue;">Privacy Policy</a></li>
+                        <li><a href="#terms" style="color: lightblue;">Terms of Use</a></li>
+                        <li><a href="#security" style="color: lightblue;">Security</a></li>
+                    </ul>
+                </td>
+                <td width="20%">
+                    <h4>Social</h4>
+                    <ul style="color: lightgray;">
+                        <li><a href="https://facebook.com" target="_blank" style="color: lightblue;">Facebook</a></li>
+                        <li><a href="https://twitter.com" target="_blank" style="color: lightblue;">Twitter</a></li>
+                        <li><a href="https://youtube.com" target="_blank" style="color: lightblue;">YouTube</a></li>
+                        <li><a href="https://instagram.com" target="_blank" style="color: lightblue;">Instagram</a></li>
+                    </ul>
+                </td>
+                <td width="20%">
+                    <h4>Download App</h4>
+                    <img src="https://placehold.co/100x30/000000/ffffff?text=Play+Store" title="Download Flipkart app" alt="Google Play Store download" width="100" height="30">
+                    <br><br>
+                    <img src="https://placehold.co/100x30/000000/ffffff?text=App+Store" title="Download from App Store" alt="Apple App Store download" width="100" height="30">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="5" align="center" style="border-top: 1px solid #333;">
+                    <small style="color: lightgray;">
+                        © 2025 Flipkart Internet Private Limited. All rights reserved.<br>
+                        Made for Educational Purpose | Complete HTML Wireframe Tutorial
+                    </small>
+                </td>
+            </tr>
+        </table>
+    </footer>
+    
+</body>
+</html>
